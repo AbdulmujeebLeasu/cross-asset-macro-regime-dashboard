@@ -1,0 +1,59 @@
+{
+  "requested_daily_start": "2016-12-15",
+  "requested_daily_end": "2026-12-15",
+  "first_correlation_date": "2017-03-16",
+  "last_common_market_date": "2026-12-11",
+  "daily_change_rows": 2489,
+  "series_coverage": {
+    "SP500": {
+      "first": "2016-12-16",
+      "last": "2026-12-14",
+      "observations": 2511,
+      "source": "https://fred.stlouisfed.org/series/SP500"
+    },
+    "DGS10": {
+      "first": "2016-12-15",
+      "last": "2026-12-11",
+      "observations": 2497,
+      "source": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    "BAA10Y": {
+      "first": "2016-12-15",
+      "last": "2026-12-11",
+      "observations": 2492,
+      "source": "https://fred.stlouisfed.org/series/BAA10Y"
+    },
+    "T10YIE": {
+      "first": "2016-12-15",
+      "last": "2026-12-14",
+      "observations": 2498,
+      "source": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    "INDPRO": {
+      "first": "2016-12-01",
+      "last": "2026-10-01",
+      "observations": 119,
+      "source": "https://fred.stlouisfed.org/series/INDPRO"
+    },
+    "CPIAUCSL": {
+      "first": "2016-12-01",
+      "last": "2026-11-01",
+      "observations": 119,
+      "source": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    }
+  },
+  "growth_threshold_yoy_pct": 0.7391070156205659,
+  "inflation_threshold_yoy_pct": 2.6964439164939513,
+  "months_by_regime": {
+    "High Growth / High Inflation": 36,
+    "High Growth / Low Inflation": 23,
+    "Low Growth / High Inflation": 23,
+    "Low Growth / Low Inflation": 35
+  },
+  "unclassified_months": [
+    "2025-10-01",
+    "2026-10-01",
+    "2026-11-01"
+  ],
+  "last_classified_month": "2026-09-01"
+}

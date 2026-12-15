@@ -1,0 +1,27 @@
+regime,start_month,end_month,months
+Low Growth / Low Inflation,2016-12-01,2017-01-01,2
+Low Growth / High Inflation,2017-02-01,2017-02-01,1
+High Growth / Low Inflation,2017-03-01,2018-04-01,14
+High Growth / High Inflation,2018-05-01,2018-07-01,3
+High Growth / Low Inflation,2018-08-01,2019-02-01,7
+Low Growth / Low Inflation,2019-03-01,2021-02-01,24
+High Growth / Low Inflation,2021-03-01,2021-03-01,1
+High Growth / High Inflation,2021-04-01,2022-10-01,19
+Low Growth / High Inflation,2022-11-01,2023-11-01,13
+High Growth / High Inflation,2023-12-01,2023-12-01,1
+Low Growth / High Inflation,2024-01-01,2024-04-01,4
+High Growth / High Inflation,2024-05-01,2024-06-01,2
+Low Growth / High Inflation,2024-07-01,2024-07-01,1
+Low Growth / Low Inflation,2024-08-01,2024-10-01,3
+Low Growth / High Inflation,2024-11-01,2024-12-01,2
+High Growth / High Inflation,2025-01-01,2025-02-01,2
+Low Growth / Low Inflation,2025-03-01,2025-03-01,1
+High Growth / Low Inflation,2025-04-01,2025-04-01,1
+Low Growth / Low Inflation,2025-05-01,2025-06-01,2
+High Growth / High Inflation,2025-07-01,2025-07-01,1
+Low Growth / High Inflation,2025-08-01,2025-08-01,1
+High Growth / High Inflation,2025-09-01,2025-09-01,1
+High Growth / High Inflation,2025-11-01,2025-11-01,1
+Low Growth / Low Inflation,2025-12-01,2026-02-01,3
+Low Growth / High Inflation,2026-03-01,2026-03-01,1
+High Growth / High Inflation,2026-04-01,2026-09-01,6
